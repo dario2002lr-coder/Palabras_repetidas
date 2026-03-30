@@ -1,0 +1,44 @@
+# Ambiente virtual
+venv/
+env/
+ENV/
+.venv/
+
+# PyInstaller (no necesarios para versionar)
+build/
+dist/
+*.spec
+*.exe
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribuciones
+*.egg-info/
+.eggs/
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos del sistema
+Thumbs.db
+.env
+.env.local
+
+# Archivos de prueba y logs locales
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Datos locales (si es necesario, descomenta)
+# data/

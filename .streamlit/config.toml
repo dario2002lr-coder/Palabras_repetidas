@@ -1,0 +1,20 @@
+[logger]
+level = "error"
+
+[client]
+showErrorDetails = false
+toolbarMode = "viewer"
+
+[server]
+headless = true
+runOnSave = false
+port = 8501
+enableXsrfProtection = false
+enableCORS = false
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[ui]
+hideTopBar = false
